@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Zoom Level Extension",
+  "description": "Adds minzoom and maxzoom properties for tile zoom level handling.",
+  "type": "object",
+  "stac_version": "1.0.0",
+  "properties": {
+    "minzoom": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 24
+    },
+    "maxzoom": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 24
+    }
+  },
+  "required": [],
+  "additionalProperties": true
+}
